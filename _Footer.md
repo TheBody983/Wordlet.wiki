@@ -1,1 +1,1 @@
-Custom footer test
+Wordlet - The Word Wallet
