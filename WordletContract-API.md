@@ -1,4 +1,5 @@
-```pub contract WordletContract 
+``` Cadence
+pub contract WordletContract 
     pub resource NFT
         id: UInt64
         metadata: {String: String}
