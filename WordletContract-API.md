@@ -1,5 +1,7 @@
 pub contract WordletContract 
     pub resource NFT
+        id: UInt64
+        metadata: {String: String}
 
     pub resource interface NFTReceiver 
         pub fun deposit(token: @NFT, metadata: {String : String})
